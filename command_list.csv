@@ -1,0 +1,34 @@
+    1  git config --global user.name "Kirichenko Yelyzaveta"
+    2  git config --global user.email marcel.2017.myr@gmail.com
+    3  git clone https://github.com/Yelyzaveta29/HW_10.git
+    4  cd HW_10
+    5  touch text_ignore.txt
+    6  echo "text_ignore.txt" >> .gitignore
+    7  git add text_ignore.txt
+    8  git status
+    9  git add
+   10  git add . 
+   11  git rm --cached text_ignore.txt
+   12  git add .gitignore
+   13  git commit -m "Updated .gitignore to ignore text_ignore.txt"
+   14  git status
+   15  touch main_test.txt
+   16  git status
+   17  git add .
+   18  git commit -m "Added empty main_test.txt"
+   19  git status
+   20  git checkout -b develop
+   21  touch develop_test.txt
+   22  git add .
+   23  git commit -m "Added empty develop_test.txt"
+   24  echo "just a small change" >> develop_test.txt
+   25  git status
+   26  git commit -m "Updated develop_test.txt with small change"
+   27  git checkout main
+   28  git merge develop
+   29  git log
+   30  git add develop_test.txt
+   31  git commit -m "Updated develop_test.txt with small change"
+   32  git checkout main
+   33  git merge develop
+   34  history > command_list.csv
